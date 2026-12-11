@@ -1,3 +1,7 @@
+Teste
+
+
+
 FMini Live Mode 1.0 — 07/12/2026
 By Ivander Nogueira | Based on FMini-1 by Guilherme Ruppert
 https://github.com/ruppert/fmini-1
@@ -35,3 +39,4 @@ está no ZIP fonte do firmware e do Desktop; HTML inclui código e licença.
 Antes de publicação pública, revisar licenças do SDK, dependências do EXE,
 recursos gráficos e condições de redistribuição. Este pacote não é uma
 auditoria jurídica nem confirmação de conformidade integral.
+
