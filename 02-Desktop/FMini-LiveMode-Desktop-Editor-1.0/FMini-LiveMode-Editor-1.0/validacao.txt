@@ -1,0 +1,235 @@
+test_coalescing (test_protocol.ProtocolTests.test_coalescing) ... ok
+test_decode (test_protocol.ProtocolTests.test_decode) ... ok
+test_descriptor_and_set (test_protocol.ProtocolTests.test_descriptor_and_set) ... ok
+test_frames (test_protocol.ProtocolTests.test_frames) ... ok
+test_frel_capability_and_frames (test_protocol.ProtocolTests.test_frel_capability_and_frames) ... ok
+test_glide_effective_value (test_protocol.ProtocolTests.test_glide_effective_value) ... ok
+test_info (test_protocol.ProtocolTests.test_info) ... ok
+test_no_slot_or_engine_write (test_protocol.ProtocolTests.test_no_slot_or_engine_write) ... ok
+test_osc_ranges_and_wave_limits (test_protocol.ProtocolTests.test_osc_ranges_and_wave_limits) ... ok
+test_patch_edit (test_protocol.ProtocolTests.test_patch_edit) ... ok
+test_same_value_freshness (test_protocol.ProtocolTests.test_same_value_freshness) ... ok
+test_switch_mask_preserves_other_bits (test_protocol.ProtocolTests.test_switch_mask_preserves_other_bits) ... ok
+test_frel_confirmation_no_echo (test_worker.WorkerTests.test_frel_confirmation_no_echo) ... ok
+test_frel_unsupported (test_worker.WorkerTests.test_frel_unsupported) ... ok
+test_independent_switches_and_glide_pair (test_worker.WorkerTests.test_independent_switches_and_glide_pair) ... ok
+test_latest_only (test_worker.WorkerTests.test_latest_only) ... ok
+test_patch_read_modify_verify (test_worker.WorkerTests.test_patch_read_modify_verify) ... ok
+test_reload_discards (test_worker.WorkerTests.test_reload_discards) ... ok
+test_set_confirmation (test_worker.WorkerTests.test_set_confirmation) ... ok
+test_all_panel_ids_are_authorized_and_unique (test_panel.PanelTests.test_all_panel_ids_are_authorized_and_unique) ... ok
+test_choice_names_and_mappings (test_panel.PanelTests.test_choice_names_and_mappings) ... ok
+test_disconnect_blocks_edit_and_cancels_drag (test_panel.PanelTests.test_disconnect_blocks_edit_and_cancels_drag) ... ok
+test_engine_offset_is_dynamic (test_panel.PanelTests.test_engine_offset_is_dynamic) ... ok
+test_filter_release_has_no_false_protocol_binding (test_panel.PanelTests.test_filter_release_has_no_false_protocol_binding) ... ok
+test_footer_and_diagnostics_structure (test_panel.PanelTests.test_footer_and_diagnostics_structure) ... ok
+test_footer_has_no_frame (test_panel.PanelTests.test_footer_has_no_frame) ... ok
+test_pending_value_is_not_overwritten (test_panel.PanelTests.test_pending_value_is_not_overwritten) ... ok
+test_physical_update_never_writes (test_panel.PanelTests.test_physical_update_never_writes) ... ok
+test_virtual_knob_writes_only_its_key (test_panel.PanelTests.test_virtual_knob_writes_only_its_key) ... ok
+test_switch_sync_without_echo (test_panel.SelectorTests.test_switch_sync_without_echo) ... ok
+test_wave_sync_without_echo (test_panel.SelectorTests.test_wave_sync_without_echo) ... ok
+test_identity (test_manager07.OTATests.test_identity) ... ok
+test_invalid_image (test_manager07.OTATests.test_invalid_image) ... ok
+test_pack_response (test_manager07.OTATests.test_pack_response) ... ok
+test_pair (test_manager07.OTATests.test_pair) ... ok
+test_request (test_manager07.OTATests.test_request) ... ok
+test_all_records (test_manager07.PresetTests.test_all_records) ... ok
+test_backup_and_verify (test_manager07.PresetTests.test_backup_and_verify) ... ok
+test_frames (test_manager07.PresetTests.test_frames) ... ok
+test_import_validation (test_manager07.PresetTests.test_import_validation) ... ok
+test_master_confirmed (test_manager07.PresetTests.test_master_confirmed) ... ok
+test_names (test_manager07.PresetTests.test_names) ... ok
+test_restore_200 (test_manager07.PresetTests.test_restore_200) ... ok
+test_restore_denied_never_writes (test_manager07.PresetTests.test_restore_denied_never_writes) ... ok
+test_save_confirmed (test_manager07.PresetTests.test_save_confirmed) ... ok
+test_save_guard (test_manager07.PresetTests.test_save_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.028s
+
+OK
+FWSC valid: 651313 864bf67246893d8240dd936082a23d54d21d6746e227a2d6cdf8db90cef8001f
+Corrupted image rejected: CRC do firmware invalido
+
+Revisao visual: 46 testes de regressao aprovados, sintaxe Python validada,
+ICO com 7 resolucoes e transparencia verificado. PySide6 e compilacao
+Windows indisponiveis neste ambiente; testar e compilar no Windows.
+
+Icone original: PNG RGBA identico aos pixels do WebP 240 x 240; ICO
+com 7 resolucoes verificadas pixel a pixel contra o redimensionamento.
+test_coalescing (test_protocol.ProtocolTests.test_coalescing) ... ok
+test_decode (test_protocol.ProtocolTests.test_decode) ... ok
+test_descriptor_and_set (test_protocol.ProtocolTests.test_descriptor_and_set) ... ok
+test_frames (test_protocol.ProtocolTests.test_frames) ... ok
+test_frel_capability_and_frames (test_protocol.ProtocolTests.test_frel_capability_and_frames) ... ok
+test_glide_effective_value (test_protocol.ProtocolTests.test_glide_effective_value) ... ok
+test_info (test_protocol.ProtocolTests.test_info) ... ok
+test_no_slot_or_engine_write (test_protocol.ProtocolTests.test_no_slot_or_engine_write) ... ok
+test_osc_ranges_and_wave_limits (test_protocol.ProtocolTests.test_osc_ranges_and_wave_limits) ... ok
+test_patch_edit (test_protocol.ProtocolTests.test_patch_edit) ... ok
+test_same_value_freshness (test_protocol.ProtocolTests.test_same_value_freshness) ... ok
+test_switch_mask_preserves_other_bits (test_protocol.ProtocolTests.test_switch_mask_preserves_other_bits) ... ok
+test_frel_confirmation_no_echo (test_worker.WorkerTests.test_frel_confirmation_no_echo) ... ok
+test_frel_unsupported (test_worker.WorkerTests.test_frel_unsupported) ... ok
+test_independent_switches_and_glide_pair (test_worker.WorkerTests.test_independent_switches_and_glide_pair) ... ok
+test_latest_only (test_worker.WorkerTests.test_latest_only) ... ok
+test_patch_read_modify_verify (test_worker.WorkerTests.test_patch_read_modify_verify) ... ok
+test_reload_discards (test_worker.WorkerTests.test_reload_discards) ... ok
+test_set_confirmation (test_worker.WorkerTests.test_set_confirmation) ... ok
+test_all_panel_ids_are_authorized_and_unique (test_panel.PanelTests.test_all_panel_ids_are_authorized_and_unique) ... ok
+test_choice_names_and_mappings (test_panel.PanelTests.test_choice_names_and_mappings) ... ok
+test_disconnect_blocks_edit_and_cancels_drag (test_panel.PanelTests.test_disconnect_blocks_edit_and_cancels_drag) ... ok
+test_engine_offset_is_dynamic (test_panel.PanelTests.test_engine_offset_is_dynamic) ... ok
+test_filter_release_has_no_false_protocol_binding (test_panel.PanelTests.test_filter_release_has_no_false_protocol_binding) ... ok
+test_footer_and_diagnostics_structure (test_panel.PanelTests.test_footer_and_diagnostics_structure) ... ok
+test_footer_has_no_frame (test_panel.PanelTests.test_footer_has_no_frame) ... ok
+test_pending_value_is_not_overwritten (test_panel.PanelTests.test_pending_value_is_not_overwritten) ... ok
+test_physical_update_never_writes (test_panel.PanelTests.test_physical_update_never_writes) ... ok
+test_virtual_knob_writes_only_its_key (test_panel.PanelTests.test_virtual_knob_writes_only_its_key) ... ok
+test_switch_sync_without_echo (test_panel.SelectorTests.test_switch_sync_without_echo) ... ok
+test_wave_sync_without_echo (test_panel.SelectorTests.test_wave_sync_without_echo) ... ok
+test_identity (test_manager07.OTATests.test_identity) ... ok
+test_invalid_image (test_manager07.OTATests.test_invalid_image) ... ok
+test_pack_response (test_manager07.OTATests.test_pack_response) ... ok
+test_pair (test_manager07.OTATests.test_pair) ... ok
+test_request (test_manager07.OTATests.test_request) ... ok
+test_all_records (test_manager07.PresetTests.test_all_records) ... ok
+test_backup_and_verify (test_manager07.PresetTests.test_backup_and_verify) ... ok
+test_frames (test_manager07.PresetTests.test_frames) ... ok
+test_import_validation (test_manager07.PresetTests.test_import_validation) ... ok
+test_master_confirmed (test_manager07.PresetTests.test_master_confirmed) ... ok
+test_names (test_manager07.PresetTests.test_names) ... ok
+test_restore_200 (test_manager07.PresetTests.test_restore_200) ... ok
+test_restore_denied_never_writes (test_manager07.PresetTests.test_restore_denied_never_writes) ... ok
+test_save_confirmed (test_manager07.PresetTests.test_save_confirmed) ... ok
+test_save_guard (test_manager07.PresetTests.test_save_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.026s
+
+OK
+
+EXE Windows nao compilado neste ambiente.
+
+Revisao do icone branco: PNG RGBA 1000 x 1000 identico aos pixels do novo WebP; ICO com sete resolucoes confirmadas. Codigo e scripts de compilacao inalterados.
+
+REVISAO DO ICONE (NOME, LARGURA MAXIMA)
+Imagem original RGBA 1000 x 1000; bbox alfa (18,242,983,763).
+Tela quadrada 965 x 965; proporcao preservada, sem redesenho.
+ICO com sete resolucoes verificadas e ZIP verificado.
+Codigo Python e scripts BAT identicos ao pacote anterior.
+Testes anteriores nao repetidos: PySide6 indisponivel no ambiente atual.
+EXE Windows deve ser recompilado pelo usuario.
+
+REVISAO MONOGRAMA FM
+Original RGBA 1000 x 1000, bbox alfa (18,133,976,876), tela 958 x 958.
+Sem redesenho. ICO com sete resolucoes; bbox alfa >=128 em 24px: (0,3,24,21).
+Compilacao sintatica Python e 46 testes automatizados aprovados.
+EXE Windows e exibicao real na barra de tarefas nao testados neste ambiente.
+test_coalescing (test_protocol.ProtocolTests.test_coalescing) ... ok
+test_decode (test_protocol.ProtocolTests.test_decode) ... ok
+test_descriptor_and_set (test_protocol.ProtocolTests.test_descriptor_and_set) ... ok
+test_frames (test_protocol.ProtocolTests.test_frames) ... ok
+test_frel_capability_and_frames (test_protocol.ProtocolTests.test_frel_capability_and_frames) ... ok
+test_glide_effective_value (test_protocol.ProtocolTests.test_glide_effective_value) ... ok
+test_info (test_protocol.ProtocolTests.test_info) ... ok
+test_no_slot_or_engine_write (test_protocol.ProtocolTests.test_no_slot_or_engine_write) ... ok
+test_osc_ranges_and_wave_limits (test_protocol.ProtocolTests.test_osc_ranges_and_wave_limits) ... ok
+test_patch_edit (test_protocol.ProtocolTests.test_patch_edit) ... ok
+test_same_value_freshness (test_protocol.ProtocolTests.test_same_value_freshness) ... ok
+test_switch_mask_preserves_other_bits (test_protocol.ProtocolTests.test_switch_mask_preserves_other_bits) ... ok
+test_frel_confirmation_no_echo (test_worker.WorkerTests.test_frel_confirmation_no_echo) ... ok
+test_frel_unsupported (test_worker.WorkerTests.test_frel_unsupported) ... ok
+test_independent_switches_and_glide_pair (test_worker.WorkerTests.test_independent_switches_and_glide_pair) ... ok
+test_latest_only (test_worker.WorkerTests.test_latest_only) ... ok
+test_patch_read_modify_verify (test_worker.WorkerTests.test_patch_read_modify_verify) ... ok
+test_reload_discards (test_worker.WorkerTests.test_reload_discards) ... ok
+test_set_confirmation (test_worker.WorkerTests.test_set_confirmation) ... ok
+test_all_panel_ids_are_authorized_and_unique (test_panel.PanelTests.test_all_panel_ids_are_authorized_and_unique) ... ok
+test_choice_names_and_mappings (test_panel.PanelTests.test_choice_names_and_mappings) ... ok
+test_disconnect_blocks_edit_and_cancels_drag (test_panel.PanelTests.test_disconnect_blocks_edit_and_cancels_drag) ... ok
+test_engine_offset_is_dynamic (test_panel.PanelTests.test_engine_offset_is_dynamic) ... ok
+test_filter_release_has_no_false_protocol_binding (test_panel.PanelTests.test_filter_release_has_no_false_protocol_binding) ... ok
+test_footer_and_diagnostics_structure (test_panel.PanelTests.test_footer_and_diagnostics_structure) ... ok
+test_footer_has_no_frame (test_panel.PanelTests.test_footer_has_no_frame) ... ok
+test_pending_value_is_not_overwritten (test_panel.PanelTests.test_pending_value_is_not_overwritten) ... ok
+test_physical_update_never_writes (test_panel.PanelTests.test_physical_update_never_writes) ... ok
+test_virtual_knob_writes_only_its_key (test_panel.PanelTests.test_virtual_knob_writes_only_its_key) ... ok
+test_switch_sync_without_echo (test_panel.SelectorTests.test_switch_sync_without_echo) ... ok
+test_wave_sync_without_echo (test_panel.SelectorTests.test_wave_sync_without_echo) ... ok
+test_identity (test_manager07.OTATests.test_identity) ... ok
+test_invalid_image (test_manager07.OTATests.test_invalid_image) ... ok
+test_pack_response (test_manager07.OTATests.test_pack_response) ... ok
+test_pair (test_manager07.OTATests.test_pair) ... ok
+test_request (test_manager07.OTATests.test_request) ... ok
+test_all_records (test_manager07.PresetTests.test_all_records) ... ok
+test_backup_and_verify (test_manager07.PresetTests.test_backup_and_verify) ... ok
+test_frames (test_manager07.PresetTests.test_frames) ... ok
+test_import_validation (test_manager07.PresetTests.test_import_validation) ... ok
+test_master_confirmed (test_manager07.PresetTests.test_master_confirmed) ... ok
+test_names (test_manager07.PresetTests.test_names) ... ok
+test_restore_200 (test_manager07.PresetTests.test_restore_200) ... ok
+test_restore_denied_never_writes (test_manager07.PresetTests.test_restore_denied_never_writes) ... ok
+test_save_confirmed (test_manager07.PresetTests.test_save_confirmed) ... ok
+test_save_guard (test_manager07.PresetTests.test_save_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.026s
+
+OK
+
+REVISAO ICONE FM COM CONTORNO
+Arte original preservada, sete tamanhos ICO verificados.
+Compilacao sintatica Python concluida. EXE Windows nao gerado neste ambiente.
+test_coalescing (test_protocol.ProtocolTests.test_coalescing) ... ok
+test_decode (test_protocol.ProtocolTests.test_decode) ... ok
+test_descriptor_and_set (test_protocol.ProtocolTests.test_descriptor_and_set) ... ok
+test_frames (test_protocol.ProtocolTests.test_frames) ... ok
+test_frel_capability_and_frames (test_protocol.ProtocolTests.test_frel_capability_and_frames) ... ok
+test_glide_effective_value (test_protocol.ProtocolTests.test_glide_effective_value) ... ok
+test_info (test_protocol.ProtocolTests.test_info) ... ok
+test_no_slot_or_engine_write (test_protocol.ProtocolTests.test_no_slot_or_engine_write) ... ok
+test_osc_ranges_and_wave_limits (test_protocol.ProtocolTests.test_osc_ranges_and_wave_limits) ... ok
+test_patch_edit (test_protocol.ProtocolTests.test_patch_edit) ... ok
+test_same_value_freshness (test_protocol.ProtocolTests.test_same_value_freshness) ... ok
+test_switch_mask_preserves_other_bits (test_protocol.ProtocolTests.test_switch_mask_preserves_other_bits) ... ok
+test_frel_confirmation_no_echo (test_worker.WorkerTests.test_frel_confirmation_no_echo) ... ok
+test_frel_unsupported (test_worker.WorkerTests.test_frel_unsupported) ... ok
+test_independent_switches_and_glide_pair (test_worker.WorkerTests.test_independent_switches_and_glide_pair) ... ok
+test_latest_only (test_worker.WorkerTests.test_latest_only) ... ok
+test_patch_read_modify_verify (test_worker.WorkerTests.test_patch_read_modify_verify) ... ok
+test_reload_discards (test_worker.WorkerTests.test_reload_discards) ... ok
+test_set_confirmation (test_worker.WorkerTests.test_set_confirmation) ... ok
+test_all_panel_ids_are_authorized_and_unique (test_panel.PanelTests.test_all_panel_ids_are_authorized_and_unique) ... ok
+test_choice_names_and_mappings (test_panel.PanelTests.test_choice_names_and_mappings) ... ok
+test_disconnect_blocks_edit_and_cancels_drag (test_panel.PanelTests.test_disconnect_blocks_edit_and_cancels_drag) ... ok
+test_engine_offset_is_dynamic (test_panel.PanelTests.test_engine_offset_is_dynamic) ... ok
+test_filter_release_has_no_false_protocol_binding (test_panel.PanelTests.test_filter_release_has_no_false_protocol_binding) ... ok
+test_footer_and_diagnostics_structure (test_panel.PanelTests.test_footer_and_diagnostics_structure) ... ok
+test_footer_has_no_frame (test_panel.PanelTests.test_footer_has_no_frame) ... ok
+test_pending_value_is_not_overwritten (test_panel.PanelTests.test_pending_value_is_not_overwritten) ... ok
+test_physical_update_never_writes (test_panel.PanelTests.test_physical_update_never_writes) ... ok
+test_virtual_knob_writes_only_its_key (test_panel.PanelTests.test_virtual_knob_writes_only_its_key) ... ok
+test_switch_sync_without_echo (test_panel.SelectorTests.test_switch_sync_without_echo) ... ok
+test_wave_sync_without_echo (test_panel.SelectorTests.test_wave_sync_without_echo) ... ok
+test_identity (test_manager07.OTATests.test_identity) ... ok
+test_invalid_image (test_manager07.OTATests.test_invalid_image) ... ok
+test_pack_response (test_manager07.OTATests.test_pack_response) ... ok
+test_pair (test_manager07.OTATests.test_pair) ... ok
+test_request (test_manager07.OTATests.test_request) ... ok
+test_all_records (test_manager07.PresetTests.test_all_records) ... ok
+test_backup_and_verify (test_manager07.PresetTests.test_backup_and_verify) ... ok
+test_frames (test_manager07.PresetTests.test_frames) ... ok
+test_import_validation (test_manager07.PresetTests.test_import_validation) ... ok
+test_master_confirmed (test_manager07.PresetTests.test_master_confirmed) ... ok
+test_names (test_manager07.PresetTests.test_names) ... ok
+test_restore_200 (test_manager07.PresetTests.test_restore_200) ... ok
+test_restore_denied_never_writes (test_manager07.PresetTests.test_restore_denied_never_writes) ... ok
+test_save_confirmed (test_manager07.PresetTests.test_save_confirmed) ... ok
+test_save_guard (test_manager07.PresetTests.test_save_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.026s
+
+OK

@@ -1,0 +1,21 @@
+FMini Live Mode 1.0 - validacao de empacotamento
+Firmware: SHA-256 identico ao IN.02.3 aprovado.
+Desktop: 66 testes aprovados; sintaxe Python compilada.
+Web: regressao em Chromium com MIDI simulado.
+Instalador: interface aberta com set_content no Chromium; validacao do modelo, CRC e rotulo SHA-256 de ambos os FWSC; funcao de hash fornecida pelo host no teste se WebCrypto indisponivel. Navegacao file:// bloqueada pela politica deste ambiente. Nenhuma gravacao fisica.
+UI FMini Live Mode - Web Editor 1.0 64
+7
+IN023 CRC OK
+original CRC OK
+corrupt CRC rejected
+live connected
+hold write OK
+push OK
+select OK
+save OK
+export OK
+import OK
+backup OK
+restore OK
+legacy update mode OK
+OTA: resposta de dados, limite de leitura e fase incorreta validados por simulacao

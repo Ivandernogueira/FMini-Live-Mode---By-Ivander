@@ -1,0 +1,12 @@
+6f95edc753e6db01c3297e025e8ce9711b8c228460653cf7902b5e13dfd43dea  LEIA-ME.txt
+864bf67246893d8240dd936082a23d54d21d6746e227a2d6cdf8db90cef8001f  01-Firmware/FMini-LiveMode-SMK37-1.0.fwsc
+41a0b2578927a06b9c226a576560107978d795dcbbfae9ac15807d7ade58d820  01-Firmware/SHA256.txt
+71bbbba979a0385ee88a30081d67c15b19f2700b332d736ec3fb01aba96356c2  02-Desktop/FMini-LiveMode-Desktop-Editor-1.0.zip
+79eb12027f8e74a833b18fd9cddd0688af3fc293fba2eb51d226c2d81162616b  03-Web/FMini-LiveMode-Web-Editor-1.0.html
+4b82ede3f200e876310d49654e594d4a2dfd3716fcf94e066f37fd9e03d49688  04-Instalador/FMini-LiveMode-Installer-1.0.html
+e256bd733809920d190a4b59a521f939c7fe122891c8816e65d585bd81203572  05-Codigo-fonte/FMini-LiveMode-1.0-Firmware-Source.zip
+9fa447161ce8a9e8cc82cca0c11d6de734b673a4a182800314c93767cfcd9842  06-Recuperacao/fmini-1-smk37-2.6.7.fwsc
+b9692c949df77559bb1bd06bb198ef102fd890b4d7300bba54c13f25507a0bbc  07-Identidade/FMini-LiveMode-1.0.ico
+0e962639ff961f26fe91a10568d4d9ba444c7654ac6e85070c6b917a5ae3d04c  07-Identidade/FMini-LiveMode-1.0.png
+02b172473f1b839b499420b343223c4916fd3776287f8fef7cc9ffe77d152d45  08-Validacao/validacao-1.0.txt
+9a23ca10932cf996e0331c3638128443dc2fe477dd7c9b05afe891678784800f  08-Validacao/desktop-tests.txt
